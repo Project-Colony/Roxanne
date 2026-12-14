@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/Project-Colony/Roxanne/compare/v0.1.3...v0.1.4) (2026-12-12)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 10 updates ([#35](https://github.com/Project-Colony/Roxanne/issues/35)) ([5a4cef3](https://github.com/Project-Colony/Roxanne/commit/5a4cef31778aebe51b6eb85b4a35002fbfc8ec57))
+
 ## [0.1.3](https://github.com/Project-Colony/Roxanne/compare/v0.1.2...v0.1.3) (2026-12-04)
 
 
