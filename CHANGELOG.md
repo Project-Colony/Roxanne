@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.6](https://github.com/Project-Colony/Roxanne/compare/v0.1.5...v0.1.6) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 20 updates ([#43](https://github.com/Project-Colony/Roxanne/issues/43)) ([af0ce83](https://github.com/Project-Colony/Roxanne/commit/af0ce83b0649030d560593faa34e9545305b8770))
+* **deps:** bump walkdir from 2.5.1 to 3.1.0 ([#39](https://github.com/Project-Colony/Roxanne/issues/39)) ([c1461bc](https://github.com/Project-Colony/Roxanne/commit/c1461bc2bdcf1f54bb1aa3ec9d9821f69f29f18f))
+
 ## [0.1.5](https://github.com/Project-Colony/Roxanne/compare/v0.1.4...v0.1.5) (2026-12-18)
 
 
