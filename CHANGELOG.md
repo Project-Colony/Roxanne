@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7](https://github.com/Project-Colony/Roxanne/compare/v0.1.6...v0.1.7) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** bump windows-sys from 0.52.0 to 0.59.0 ([#44](https://github.com/Project-Colony/Roxanne/issues/44)) ([f2d0468](https://github.com/Project-Colony/Roxanne/commit/f2d0468e4d90c7402aa06a0595c6ab295e3d805f))
+* **deps:** update the dependencies ([#46](https://github.com/Project-Colony/Roxanne/issues/46)) ([c87fdf6](https://github.com/Project-Colony/Roxanne/commit/c87fdf6c467ae4d6f652a9ebd8c03068061a2078))
+
 ## [0.1.6](https://github.com/Project-Colony/Roxanne/compare/v0.1.5...v0.1.6) (2026-12-25)
 
 
