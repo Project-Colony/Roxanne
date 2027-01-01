@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.8](https://github.com/Project-Colony/Roxanne/compare/v0.1.7...v0.1.8) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#52](https://github.com/Project-Colony/Roxanne/issues/52)) ([710dcd8](https://github.com/Project-Colony/Roxanne/commit/710dcd8e10ef6176d281bf547eec15f54b6855eb))
+* **deps:** bump the cargo-minor group across 1 directory with 11 updates ([#53](https://github.com/Project-Colony/Roxanne/issues/53)) ([5f8ce6e](https://github.com/Project-Colony/Roxanne/commit/5f8ce6e6c432e47fd50e16c23ef2835b197fe950))
+* **deps:** bump zbus from 5.19.2 to 5.19.3 ([#50](https://github.com/Project-Colony/Roxanne/issues/50)) ([3afce18](https://github.com/Project-Colony/Roxanne/commit/3afce18b66753949b77ce9c22d272c88caf0e259))
+* **deps:** bump zbus_macros from 5.19.2 to 5.19.3 ([#51](https://github.com/Project-Colony/Roxanne/issues/51)) ([e294670](https://github.com/Project-Colony/Roxanne/commit/e2946708ed9d8b2cd8acaf67dabb3973d9cb0dcf))
+
 ## [0.1.7](https://github.com/Project-Colony/Roxanne/compare/v0.1.6...v0.1.7) (2026-12-31)
 
 
